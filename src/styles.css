@@ -1,0 +1,94 @@
+:root{
+    --bg-color: #d0adfd;
+    --comp-bgcolor: #b49dd3;
+    --alt-bgcolor: #e2d3f5;
+    --text-color: #98959c;
+    --font-size: 1.25rem;
+    --pad: 32px;
+    --marg: 16px;
+    --gap: 24px;
+}
+
+@font-face {
+    font-family: Elms;
+    src: url("fonts/ElmsSans-VariableFont_wght.ttf");
+}
+
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+img{
+    display: block;
+    max-inline-size: 100%;
+
+    aspect-ratio: 1.5/1;
+    height: 320px;
+}
+
+button{
+    border: 0;
+    outline: none;
+}
+
+body{
+    min-height: 100vh;
+    font-family: "Elms";
+    font-size: var(--font-size);
+    background-color: var(--bg-color);
+    padding: var(--pad);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+#content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+header{
+    margin-bottom: var(--marg);
+}
+
+nav{
+    display: grid;
+    gap: var(--gap);
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: center;
+}
+
+nav button{
+    border-radius: 12px;
+    padding: 10px 30px;
+    background-color: var(--bg-color);
+}
+
+nav button:hover{
+    background-color: var(--comp-bgcolor);
+    text-decoration: underline;
+
+}
+
+nav button:focus{
+    background-color: var(--alt-bgcolor);
+    text-decoration: underline;
+}
+
+.menu-items{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(512px, 1fr));
+    gap: var(--gap);
+}
+
+
+.food{
+    padding: var(--pad);
+    background-color: var(--alt-bgcolor);
+    opacity: 0.5;
+}
